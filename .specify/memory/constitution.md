@@ -1,6 +1,6 @@
 <!--
 Sync Impact Report
-- Version: (template) -> 1.0.0
+- Version: 1.0.0 -> 1.1.0 (II: lyrics studied by licensed link, Adam may keep private lyric notes; III: per-song personal notes)
 - Added principles: I. Honest data, II. Learn the technique, never copy the work,
   III. Adam's ear decides, IV. Manual before automation, V. Free and local first
 - Added sections: Working constraints, Workflow
@@ -24,17 +24,25 @@ Adam is labeled as such, and those are never mixed silently.
 
 ### II. Learn the technique, never copy the work
 
-Study songs for transferable choices (chord function, structure, groove,
-arrangement moves). Do not store or reproduce lyric text, do not bulk-scrape
-chord or lyric sites, do not download audio in ways that break a service's
-terms, and do not recreate a recognizable melody, lyric or recording in a
-release. AI-assisted releases disclose the tools honestly to distributors.
+Study songs for real, transferable data: chords, key, tempo, structure,
+groove, melody, arrangement and lyric craft. Lyrics are studied in full but
+held by reference: each song links to a licensed lyric page (Apple Music,
+Musixmatch, Genius), and the analysis describes the lyric craft (point of view,
+theme, rhyme, repetition, hook placement) in our own words, quoting at most a
+short line. Agents do not write out full lyric text. Adam may keep lyric text
+he pastes himself in a private, git-ignored notes file, never in the public
+repo. Do not bulk-scrape chord or lyric sites, do not download audio in ways
+that break a service's terms, and do not recreate a recognizable melody, lyric
+or recording in a release. AI-assisted releases disclose the tools honestly to
+distributors.
 
 ### III. Adam's ear decides
 
 Any claim about why Adam loves a song is a hypothesis until he confirms it on
-a named song and moment. His ratings and reactions are the ground truth that
-trains every brief, prompt and production choice.
+a named song and moment. Every song card has a field for Adam's personal
+notes. His ratings, notes and reactions are the ground truth that trains every
+brief, prompt and production choice, and they are never overwritten by an
+agent.
 
 ### IV. Manual before automation
 
@@ -67,4 +75,4 @@ This constitution guides spec-driven work in this repo. Where it conflicts with
 to match. Amendments bump the version: major for removed or redefined
 principles, minor for new principles or sections, patch for wording.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-05 | **Last Amended**: 2026-12-05
+**Version**: 1.1.0 | **Ratified**: 2026-12-05 | **Last Amended**: 2026-12-05
