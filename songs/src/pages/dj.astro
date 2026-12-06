@@ -175,6 +175,23 @@ const catalog = everySong
             ></textarea>
           </div>
 
+          <div class="tier-wrap">
+            <div class="tier-bar" role="group" aria-label="Tier">
+              <span class="direction-label">Tier</span>
+              {['S', 'A', 'B', 'C', 'D'].map((tier) => (
+                <button class="tier-button" type="button" data-tier={tier} aria-pressed="false">{tier}</button>
+              ))}
+            </div>
+            <label class="direction-label" for="tier-note">Why it is not S tier yet</label>
+            <textarea
+              class="direction-input"
+              id="tier-note"
+              data-tier-note
+              maxlength="500"
+              placeholder="what would have to change"
+            ></textarea>
+          </div>
+
           <div class="decision-bar">
             <button class="decision-button" type="button" data-action="skip" title="Skip candidate">
               <span class="decision-icon" aria-hidden="true">×</span>
@@ -230,6 +247,15 @@ const catalog = everySong
             aria-selected="false"
             data-tab="vault"
           >Banger vault</button>
+          <button
+            class="dj-tab"
+            type="button"
+            role="tab"
+            id="tiers-tab"
+            aria-controls="tiers-panel"
+            aria-selected="false"
+            data-tab="tiers"
+          >Tier list</button>
         </div>
 
         <div
@@ -277,6 +303,18 @@ const catalog = everySong
         >
           <h2>Kept songs</h2>
           <ul class="vault-list" data-vault-list></ul>
+        </div>
+
+        <div
+          class="dj-tab-panel"
+          id="tiers-panel"
+          role="tabpanel"
+          aria-labelledby="tiers-tab"
+          data-panel="tiers"
+          hidden
+        >
+          <h2>Tier list</h2>
+          <div class="tier-list" data-tier-list></div>
         </div>
       </aside>
     </div>
@@ -326,6 +364,7 @@ const catalog = everySong
   import {
     applyDecision,
     buildTasteMarkdown,
+    buildTierMarkdown,
     catalogCandidates,
     buildSteeringPrompt,
     createInitialState,
@@ -335,11 +374,15 @@ const catalog = everySong
     parseCandidateUrl,
     parseCreativeBriefPayload,
     recordReplay,
+    setCandidateNote,
+    setCandidateTier,
     shouldRefillQueue,
     summarizeTaste,
+    tierRows,
     type DecisionAction,
     type SunoCandidate,
     type SunoDJState,
+    type Tier,
   } from '../lib/suno-dj';
 
   const STORAGE_KEY = 'strummer-suno-dj-v1';
@@ -583,6 +626,69 @@ const catalog = everySong
     );
   };
 
+  const tierNote = root.querySelector<HTMLTextAreaElement>('[data-tier-note]')!;
+  const tierList = root.querySelector<HTMLElement>('[data-tier-list]')!;
+
+  // The tier and note belong to the song, not to a decision, so a song can be
+  // ranked and re-ranked without leaving the rotation.
+  const renderTiers = () => {
+    const current = getCurrent();
+    root.querySelectorAll<HTMLButtonElement>('[data-tier]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(current?.tier === button.dataset.tier));
+    });
+    if (document.activeElement !== tierNote) tierNote.value = current?.note ?? '';
+
+    tierList.replaceChildren(
+      ...tierRows(state).map((row) => {
+        const section = document.createElement('section');
+        const label = document.createElement('h3');
+        const songs = document.createElement('div');
+        section.className = 'tier-row';
+        section.dataset.tierRow = row.tier ?? 'none';
+        label.className = 'tier-row-label';
+        label.textContent = row.tier ?? 'Not ranked';
+        songs.className = 'tier-row-songs';
+        for (const candidate of row.candidates) {
+          const pick = document.createElement('button');
+          pick.className = 'tier-pick';
+          pick.type = 'button';
+          pick.textContent = candidate.title;
+          if (candidate.note) pick.title = candidate.note;
+          if (candidate.id === state.currentId) pick.setAttribute('aria-current', 'true');
+          pick.addEventListener('click', () => {
+            state = { ...state, currentId: candidate.id };
+            saveState();
+            clearFeedback();
+            render();
+          });
+          songs.append(pick);
+        }
+        section.append(label, songs);
+        return section;
+      }),
+    );
+  };
+
+  root.querySelectorAll<HTMLButtonElement>('[data-tier]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const current = getCurrent();
+      if (!current) return;
+      state = setCandidateTier(state, current.id, button.dataset.tier as Tier);
+      saveState();
+      renderTiers();
+      const tier = getCurrent()?.tier;
+      announce(tier ? `${current.title} ranked ${tier} tier.` : `${current.title} tier cleared.`);
+    });
+  });
+
+  tierNote.addEventListener('input', () => {
+    const current = getCurrent();
+    if (!current) return;
+    state = setCandidateNote(state, current.id, tierNote.value);
+    saveState();
+  });
+  tierNote.addEventListener('blur', () => renderTiers());
+
   const certifyCandidate = (candidate: SunoCandidate) => {
     const priorDecision = [...state.decisions]
       .reverse()
@@ -711,6 +817,7 @@ const catalog = everySong
     renderCreativeBrief();
     renderQueue();
     renderVault();
+    renderTiers();
     renderIteration();
   };
 
@@ -853,7 +960,7 @@ const catalog = everySong
   });
 
   root.querySelector<HTMLButtonElement>('[data-download-taste]')!.addEventListener('click', () => {
-    const markdown = buildTasteMarkdown({ state, creativeBrief });
+    const markdown = `${buildTasteMarkdown({ state, creativeBrief })}\n${buildTierMarkdown(state)}`;
     const href = URL.createObjectURL(new Blob([markdown], { type: 'text/markdown;charset=utf-8' }));
     const download = document.createElement('a');
     download.href = href;

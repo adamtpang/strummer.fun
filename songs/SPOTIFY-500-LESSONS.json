@@ -1,0 +1,56 @@
+[
+  {
+    "artist": "The Beatles",
+    "song": "Yesterday",
+    "verified_process": "McCartney developed a melody after a dream, used placeholder words, and recorded voice and acoustic guitar. George Martin proposed the string quartet.",
+    "lesson_inference": "Capture the melody before demanding finished lyrics. Add production only when the basic song already communicates.",
+    "pacifica_exercise": "Keep Girl Bossa's existing chorus. Hum two B-section melodies with nonsense syllables, choose one, then write words to its stresses. Compare guitar-only against one restrained string layer.",
+    "artist_free_prompt": "Develop my uploaded original vocal and guitar demo. Preserve the chorus melody and intimate performance. Keep the verse sparse; introduce a restrained string quartet only where it strengthens the emotional turn. No copied melodies or lyrics.",
+    "source": "https://www.thebeatles.com/yesterday-0"
+  },
+  {
+    "artist": "Billie Eilish",
+    "song": "everything i wanted",
+    "verified_process": "The writing began from a distressing dream and later reframed the chorus as a conversation about sibling support. Finneas removed and returned the piano to renew attention and filtered a vocal to embody the underwater image.",
+    "lesson_inference": "A chorus can answer the verse rather than merely repeat it. Arrangement and processing can act out an emotion.",
+    "pacifica_exercise": "Leave Girl Bossa's A section intact. Write B as one concrete scene from 2020, then C as the reply you needed then. Try a brief filtered phrase and remove one accompaniment layer before A returns.",
+    "artist_free_prompt": "Preserve my original chorus. Add an intimate verse grounded in a specific memory, followed by a bridge that changes emotional perspective. Use close vocals, selective whispered doubles, and a brief filtered transition. Let returning accompaniment create the lift.",
+    "source": "https://songexploder.net/transcripts/billie-eilish-transcript.pdf"
+  },
+  {
+    "artist": "Dua Lipa",
+    "song": "Levitating",
+    "verified_process": "Koz built the starting loop around a Roland VP-330 patch. The collaborators captured immediate melodies on phone recordings and wrote the song in a day. Stuart Price subsequently improved the bass groove; group backing vocals used varied distances and personas.",
+    "lesson_inference": "Start with one compelling sound and a playable groove. Preserve spontaneous vocal ideas; polish the bass after the song exists.",
+    "pacifica_exercise": "Make a short loop from your Cmaj7/Em7/Fmaj7/Am7 seed using one signature keyboard timbre. Sing three improvised takes into your phone, pick one hook, and add one group-response phrase.",
+    "artist_free_prompt": "Use my original chord and vocal seed for a buoyant dance-pop demo. Build around one synthetic choir texture, syncopated bass, tight drums, and playful group-response vocals. Keep the hook conversational and leave room for my melody.",
+    "source": "https://songexploder.net/transcripts/dua-lipa-transcript.pdf"
+  },
+  {
+    "artist": "Gorillaz",
+    "song": "Andromeda",
+    "verified_process": "Albarn and Twilite Tone started from a dance rhythm and bassline. Albarn established harmony on piano but used synthetic instrumentation for the record's narrative. After many alternate versions, he returned to his original improvised vocal and retained D.R.A.M.'s bridge.",
+    "lesson_inference": "Worldbuilding can define the sound palette without replacing real feeling. A collaborator needs a specific musical role, not an obligatory feature throughout.",
+    "pacifica_exercise": "Choose a Pacifica scene and restrict its palette to three sound families. Save your original vocal before generating alternatives. Try Miguel on the bridge only, then compare versions by emotional impact rather than novelty.",
+    "artist_free_prompt": "Arrange my original song as a bittersweet electronic dance track: steady four-on-the-floor pulse, warm synth bass, spacious keyboards, and an intimate imperfect lead. Keep the chorus simple. Reserve a contrasting second voice for the bridge, with no artist imitation.",
+    "source": "https://songexploder.net/transcripts/gorillaz-transcript.pdf"
+  },
+  {
+    "artist": "Tame Impala",
+    "song": "It Might Be Time",
+    "verified_process": "Parker explored chords using a fresh keyboard sound, recorded drums, selected a demo fragment as the chorus, and reused processed demo drums. He repeatedly listened to an extended chord loop to find the vocal melody. The lyric developed around his subconscious teasing him.",
+    "lesson_inference": "Changing timbre can change what you compose. A seed worth replaying can provide both structure and melody; its demo performance may be worth keeping.",
+    "pacifica_exercise": "Export your maj7 loop. Sing over it while walking or doing chores, record the best phrase, and make it the center of a new seed. Process your own tapped or played rhythm rather than automatically discarding it.",
+    "artist_free_prompt": "Build from my original chord loop and hummed hook. Use spacious keyboard chords, saturated drums, distorted synth bass, and a contrasting clean keyboard motif. Preserve the demo's rhythmic character. Let an unsettled verse lead into a forceful, memorable chorus.",
+    "source": "https://songexploder.net/transcripts/tame-impala-transcript.pdf"
+  },
+  {
+    "artist": "Lorde",
+    "song": "Sober",
+    "verified_process": "The song grew from a specific post-breakup party memory. Harmonies were recorded across the verse and selectively revealed on certain words. A synth idea became forceful brass, and an unexpected sound effect marked the bridge.",
+    "lesson_inference": "A lived scene supplies details that generic mood words cannot. One unusual accent and selective doubles can create identity without filling every moment.",
+    "pacifica_exercise": "Describe one room, one gesture, and one unspoken thought for a verse. Highlight only three words with vocal doubles. Add one original recorded texture at the bridge; remove it if it distracts from the lyric.",
+    "artist_free_prompt": "Develop my original intimate song around a vivid remembered scene. Keep the lead conversational, with backing voices appearing only on emotionally charged words. Use restrained verses and one textured bridge accent, then return to a clear chorus. Avoid constant layering.",
+    "source": "https://songexploder.net/transcripts/lorde-transcript.pdf"
+  }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 3000">
+<rect width="3000" height="3000" fill="#f3ead8"/>
+<path d="M-100 2150 C 600 1500, 1100 2500, 1700 1750 S 2700 900, 3100 1250 L 3100 1650 C 2700 1300, 2300 1750, 1800 2200 S 700 2100, -100 2600 Z" fill="#c8323e"/>
+<path d="M-100 2380 C 600 1800, 1150 2700, 1750 2000 S 2700 1150, 3100 1480" fill="none" stroke="#8f1f2a" stroke-width="14" opacity="0.5"/>
+<text x="220" y="760" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="560" letter-spacing="-18" fill="#1d1b19">GIRL</text>
+<text x="220" y="1260" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="560" fill="#1d1b19">bossa</text>
+<rect x="220" y="2700" width="300" height="12" fill="#1d1b19"/>
+<text x="220" y="2840" font-family="Helvetica, Arial, sans-serif" font-size="100" letter-spacing="50" fill="#1d1b19">PACIFICA</text>
+</svg>

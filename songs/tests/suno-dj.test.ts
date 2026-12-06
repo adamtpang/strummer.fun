@@ -4,8 +4,10 @@ import {
   applyDecision,
   buildSteeringPrompt,
   buildTasteMarkdown,
+  buildTierMarkdown,
   catalogCandidates,
   createInitialState,
+  isTier,
   mergeGeneratedCandidates,
   normalizeGeneratedCandidates,
   parseCandidateUrl,
@@ -13,8 +15,12 @@ import {
   parseCreativeBriefPayload,
   parseSunoSongUrl,
   recordReplay,
+  setCandidateNote,
+  setCandidateTier,
   shouldRefillQueue,
   summarizeTaste,
+  TIER_NOTE_MAX,
+  tierRows,
   type SunoCandidate,
 } from '../src/lib/suno-dj';
 
@@ -357,5 +363,78 @@ describe('catalog sources', () => {
 
     expect(candidates).toHaveLength(1);
     expect(candidates[0].title).toBe('girl bossa');
+  });
+});
+
+describe('tiers', () => {
+  const candidate = (id: string, extra: Record<string, unknown> = {}) => ({
+    id,
+    songId: id,
+    title: `song ${id}`,
+    url: `https://suno.com/song/${id}`,
+    embedUrl: `https://suno.com/embed/${id}`,
+    prompt: 'warm soul',
+    createdAt: '2026-10-01T00:00:00.000Z',
+    replays: 0,
+    status: 'queued' as const,
+    ...extra,
+  });
+  const base = () =>
+    createInitialState([candidate('a'), candidate('b'), candidate('c')]);
+
+  it('ranks a song, re-ranks it, and clears it when the same tier is pressed', () => {
+    let state = setCandidateTier(base(), 'a', 'S');
+    expect(state.candidates[0].tier).toBe('S');
+    state = setCandidateTier(state, 'a', 'B');
+    expect(state.candidates[0].tier).toBe('B');
+    state = setCandidateTier(state, 'a', 'B');
+    expect('tier' in state.candidates[0]).toBe(false);
+    expect(state.candidates[1].tier).toBeUndefined();
+  });
+
+  it('keeps a ranked song in the rotation', () => {
+    const state = setCandidateTier(base(), 'a', 'D');
+    expect(state.candidates[0].status).toBe('queued');
+    expect(state.currentId).toBe(base().currentId);
+  });
+
+  it('stores a capped note per song', () => {
+    const state = setCandidateNote(base(), 'b', 'x'.repeat(900));
+    expect(state.candidates[1].note).toHaveLength(TIER_NOTE_MAX);
+    expect(state.candidates[0].note).toBeUndefined();
+  });
+
+  it('groups songs S to D with the unranked ones last', () => {
+    let state = setCandidateTier(base(), 'c', 'S');
+    state = setCandidateTier(state, 'a', 'C');
+    const rows = tierRows(state);
+    expect(rows.map((row) => row.tier)).toEqual([
+      'S',
+      'A',
+      'B',
+      'C',
+      'D',
+      null,
+    ]);
+    expect(rows[0].candidates.map((entry) => entry.id)).toEqual(['c']);
+    expect(rows[3].candidates.map((entry) => entry.id)).toEqual(['a']);
+    expect(rows[5].candidates.map((entry) => entry.id)).toEqual(['b']);
+  });
+
+  it('treats an unknown stored tier as unranked', () => {
+    const state = createInitialState([candidate('a', { tier: 'Z' })]);
+    expect(isTier('Z')).toBe(false);
+    expect(tierRows(state)[5].candidates).toHaveLength(1);
+  });
+
+  it('exports the tier list with notes on one line each', () => {
+    let state = setCandidateTier(base(), 'a', 'A');
+    state = setCandidateNote(state, 'a', 'chorus drags\nneeds a lift');
+    const markdown = buildTierMarkdown(state);
+    expect(markdown).toContain('## Tier list');
+    expect(markdown).toContain('### A');
+    expect(markdown).toContain('- song a: chorus drags needs a lift');
+    expect(markdown).toContain('### Not ranked yet');
+    expect(markdown).not.toContain('### S');
   });
 });

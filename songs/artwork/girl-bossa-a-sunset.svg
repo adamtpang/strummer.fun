@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 3000">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset="0.55" stop-color="#ee7c5a"/><stop offset="1" stop-color="#c8443f"/></linearGradient>
+<clipPath id="above"><rect x="0" y="0" width="3000" height="1900"/></clipPath>
+</defs>
+<rect width="3000" height="3000" fill="url(#sky)"/>
+<circle cx="1500" cy="1900" r="760" fill="#fbe3b5" clip-path="url(#above)"/>
+<rect x="0" y="1900" width="3000" height="1100" fill="#1f4a55"/>
+<g fill="#fbe3b5" opacity="0.85">
+<rect x="1020" y="1980" width="960" height="34" rx="17"/>
+<rect x="1140" y="2090" width="720" height="30" rx="15"/>
+<rect x="1260" y="2195" width="480" height="26" rx="13"/>
+<rect x="1370" y="2295" width="260" height="22" rx="11"/>
+</g>
+<text x="1500" y="640" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="420" fill="#fff6e6">Girl Bossa</text>
+<text x="1500" y="2780" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="110" letter-spacing="60" fill="#fbe3b5">PACIFICA</text>
+</svg>

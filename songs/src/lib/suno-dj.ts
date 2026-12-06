@@ -9,6 +9,12 @@ export type CandidateStatus =
 
 export type DecisionAction = 'keep' | 'skip' | 'iterate' | 'certify';
 
+// A tier is the listener's ranking of a song, separate from its place in the
+// rotation. S is as good as the songs the listener already loves.
+export const TIERS = ['S', 'A', 'B', 'C', 'D'] as const;
+export type Tier = (typeof TIERS)[number];
+export const TIER_NOTE_MAX = 500;
+
 export type SunoCandidate = {
   id: string;
   songId: string;
@@ -20,6 +26,8 @@ export type SunoCandidate = {
   createdAt: string;
   replays: number;
   status: CandidateStatus;
+  tier?: Tier;
+  note?: string;
 };
 
 export type TasteDecision = {
@@ -644,4 +652,72 @@ export const isSunoDJState = (value: unknown): value is SunoDJState => {
     Array.isArray(candidate.decisions) &&
     (typeof candidate.currentId === 'string' || candidate.currentId === null)
   );
+};
+
+export const isTier = (value: unknown): value is Tier =>
+  typeof value === 'string' && (TIERS as readonly string[]).includes(value);
+
+// Pressing the tier a song already has clears it.
+export const setCandidateTier = (
+  state: SunoDJState,
+  candidateId: string,
+  tier: Tier,
+): SunoDJState => ({
+  ...state,
+  candidates: state.candidates.map((candidate) => {
+    if (candidate.id !== candidateId) {
+      return candidate;
+    }
+    const { tier: previous, ...rest } = candidate;
+    return previous === tier ? rest : { ...rest, tier };
+  }),
+});
+
+export const setCandidateNote = (
+  state: SunoDJState,
+  candidateId: string,
+  note: string,
+): SunoDJState => ({
+  ...state,
+  candidates: state.candidates.map((candidate) =>
+    candidate.id === candidateId
+      ? { ...candidate, note: note.slice(0, TIER_NOTE_MAX) }
+      : candidate,
+  ),
+});
+
+export type TierRow = { tier: Tier | null; candidates: SunoCandidate[] };
+
+// Rows S to D, then the songs with no tier yet under a null tier.
+export const tierRows = (state: SunoDJState): TierRow[] => [
+  ...TIERS.map((tier) => ({
+    tier,
+    candidates: state.candidates.filter((candidate) => candidate.tier === tier),
+  })),
+  {
+    tier: null,
+    candidates: state.candidates.filter((candidate) => !isTier(candidate.tier)),
+  },
+];
+
+const tierLine = (value: string) => value.replace(/\s+/g, ' ').trim();
+
+export const buildTierMarkdown = (state: SunoDJState) => {
+  const lines = ['## Tier list', ''];
+  for (const row of tierRows(state)) {
+    if (!row.candidates.length) {
+      continue;
+    }
+    lines.push(`### ${row.tier ?? 'Not ranked yet'}`, '');
+    for (const candidate of row.candidates) {
+      const note = tierLine(candidate.note ?? '');
+      const prompt = tierLine(candidate.prompt);
+      lines.push(`- ${tierLine(candidate.title)}${note ? `: ${note}` : ''}`);
+      if (prompt) {
+        lines.push(`  - prompt: ${prompt}`);
+      }
+    }
+    lines.push('');
+  }
+  return lines.join('\n');
 };
