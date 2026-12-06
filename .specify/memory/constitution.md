@@ -1,50 +1,70 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Version: (template) -> 1.0.0
+- Added principles: I. Honest data, II. Learn the technique, never copy the work,
+  III. Adam's ear decides, IV. Manual before automation, V. Free and local first
+- Added sections: Working constraints, Workflow
+- Templates: plan/spec/tasks templates read this file at runtime; no edits needed
+- Deferred TODOs: none
+-->
+
+# strummer.fun Constitution
+
+strummer.fun is a music creation, learning and practice workbench. Songs made
+here are released under the internet band Pacifica (pacifica.surf).
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Honest data
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Never invent a number, chord, tempo, credit or result. Every analyzed value
+carries its source and a confidence level. "Not found" is better than a guess.
+A value measured by software, looked up on a site, judged by ear, or stated by
+Adam is labeled as such, and those are never mixed silently.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Learn the technique, never copy the work
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+Study songs for transferable choices (chord function, structure, groove,
+arrangement moves). Do not store or reproduce lyric text, do not bulk-scrape
+chord or lyric sites, do not download audio in ways that break a service's
+terms, and do not recreate a recognizable melody, lyric or recording in a
+release. AI-assisted releases disclose the tools honestly to distributors.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Adam's ear decides
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Any claim about why Adam loves a song is a hypothesis until he confirms it on
+a named song and moment. His ratings and reactions are the ground truth that
+trains every brief, prompt and production choice.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Manual before automation
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Do a process once by hand, with Adam, before scripting or scaling it. Question
+the requirement, delete steps, simplify, then speed up, and automate last.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Free and local first
+
+Prefer free, local and open-source tools. No paid API calls, subscriptions,
+signups or purchases without Adam's explicit go. Keep paid Vercel builds rare:
+build locally first and batch merges.
+
+## Working constraints
+
+- No em dashes in any text, code comment or document.
+- Work on branches. Production deploys only from a clean, pushed commit, using
+  the master `web/` to `main` fast-forward described in `CLAUDE.md`.
+- No secrets, credentials or private personal information in git.
+- Large audio stays out of git.
+
+## Workflow
+
+Spec Kit features run one step at a time (specify, clarify, plan, tasks,
+implement). Adam reviews each step's output before the next one starts.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution guides spec-driven work in this repo. Where it conflicts with
+`CLAUDE.md` or Adam's direct instructions, those win, and this file is updated
+to match. Amendments bump the version: major for removed or redefined
+principles, minor for new principles or sections, patch for wording.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-12-05 | **Last Amended**: 2026-12-05
