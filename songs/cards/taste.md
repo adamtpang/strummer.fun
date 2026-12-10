@@ -26,7 +26,7 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | G minor | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/bol4/taste, no songbook row) | | | |
+| Chords | Cm, Bb, Eb, Dm, F (fits B♭ major, the relative major of Tunebat's G minor) | looked up | ChordU automatic transcription (search snippet) | low (automatic) |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody

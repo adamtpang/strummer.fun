@@ -26,7 +26,8 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | B♭ major | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/tennis/tender-as-a-tomb, no songbook row) | | | |
+| Chords | Eb, F, Bb, Cm (IV, V, I, ii in B♭) | looked up | Chordify transcription (search snippet) | medium (key B♭ agrees with Tunebat) |
+| Tempo | 88 BPM per Chordify, which confirms Tunebat's 176 is a double count | looked up | Chordify (search snippet) | medium |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody

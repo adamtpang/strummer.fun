@@ -26,7 +26,9 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | C major | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/fleet-foxes/montezuma, no songbook row) | | | |
+| Chord vocabulary | C, G, G7, F, F6, C/E, Em, Dm, Dsus2 | looked up | Songsterr chord list and GuitarTuna (search snippets) | medium |
+| Key and tempo | C major, 100 BPM (agrees with Tunebat: C major, 99) | looked up | GuitarTuna (search snippet) | medium (two sources agree) |
+| Tuning note | One Ultimate Guitar contributor says the album uses an open tuning, while live it is played in standard tuning in C | looked up | Ultimate Guitar chart 1059128 (search snippet) | low |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody

@@ -26,7 +26,7 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | C major | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/banes-world/you-bet-i-stare, no songbook row) | | | |
+| Chords | C, Dm, Dm7, Em; verse alternates C and Dm (played as barre chords) | looked up | Chordify transcription and Cifra Club chart (search snippets) | medium (two sources; key C and 130 BPM agree with Tunebat) |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody

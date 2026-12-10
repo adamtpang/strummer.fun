@@ -26,7 +26,8 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | G major | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/tennis/born-to-be-needed, no songbook row) | | | |
+| Chords | G, Bm, Am, D | looked up | Chordify transcription of the audio (search snippet) | low (automatic) |
+| Key | Disagree: an Ultimate Guitar chart is tagged key D; Chordify's chords and Tunebat point to G | looked up | Ultimate Guitar chart 2459338 (search snippet) | low |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody

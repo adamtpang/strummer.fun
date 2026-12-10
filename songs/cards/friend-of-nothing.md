@@ -26,7 +26,7 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | E major | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/together-pangea/friend-of-nothing, no songbook row) | | | |
+| Chords (acoustic version) | E, A7, A, F#m | looked up | Chordify transcription of the acoustic version (search snippet) | low to medium (automatic; key E agrees with Tunebat) |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody

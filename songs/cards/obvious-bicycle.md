@@ -26,7 +26,8 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | A major | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/vampire-weekend/obvious-bicycle, no songbook row) | | | |
+| Chords | A, D, E (I, IV, V in A) | looked up | UkuTabs and a Chordify piano-tutorial transcription (search snippets) | medium (two sources; Tunebat also says A major) |
+| Tempo | 83 BPM per the Chordify transcription; Tunebat's 180 is not a clean double, so tempo needs an ear check | looked up | Chordify (search snippet) | low |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody

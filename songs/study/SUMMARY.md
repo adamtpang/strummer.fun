@@ -75,8 +75,10 @@ sources only; songbook keys that themselves came from Tunebat or SongBPM exclude
   what the throughlines in `ULT-THROUGHLINE.md` are really about.
 - **Deep cards** for every song added more than once are in `songs/cards/` (41:
   5 written by hand, 36 generated). 20 of the 36 have section-by-section chords and
-  melody ranges from Hooktheory, 4 have chords from `SONGBOOK.md`, and 14 have no
-  chord source yet (no Hooktheory page, no songbook row).
+  melody ranges from Hooktheory, 4 have chords from `SONGBOOK.md`, 11 have a chord
+  vocabulary from one targeted search each (mostly automatic transcriptions, so low
+  to medium confidence), and 3 have no chord source anywhere searched: When the War
+  Ends, Demon's Cave and Tiki-Taka (99%).
 - **Second key check, on those 20 Hooktheory cards:** Tunebat and Hooktheory agree on
   the home note 11 of 20 times (Third of May counted, A♯ minor against B♭ Dorian).
   4 of the 9 misses are a fifth apart, the same error seen against the songbook.

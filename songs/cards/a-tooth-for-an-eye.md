@@ -26,7 +26,7 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | D major | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/the-knife/a-tooth-for-an-eye, no songbook row) | | | |
+| Chord loop | Em, D, C, Em | looked up | Chordify automatic transcription (search snippet) | low (automatic; Tunebat says D major, so Em may be the ii of D) |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody

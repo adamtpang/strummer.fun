@@ -26,7 +26,7 @@ looked-up sources; awaiting Adam's ear and notes. Format follows `beggin.md`.
 | Field | Value | How | Source | Confidence |
 |---|---|---|---|---|
 | Key (Tunebat) | F minor | looked up | Tunebat (Spotify algorithm) | low |
-| Progressions per section | Not found (no Hooktheory page at https://www.hooktheory.com/theorytab/view/sofi-tukker/swing, no songbook row) | | | |
+| Chords | Fm, Ab, Db, Bbm (i, III, VI, iv in F minor), 120 BPM | looked up | Chordify transcription of the Mahmut Orhan remix, not the original (search snippet) | low (remix, automatic; key F minor agrees with Tunebat for the original) |
 | The "ache" chord | Not judged yet | by ear, pending | | |
 
 ## 3. Melody
