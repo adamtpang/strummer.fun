@@ -13,7 +13,7 @@
 
 ## Requirement Completeness
 
-- [ ] No [NEEDS CLARIFICATION] markers remain (2 open: FR-012 audio source, FR-014 depth)
+- [ ] No [NEEDS CLARIFICATION] markers remain (1 open: FR-012 audio source; FR-014 depth resolved 2026-12-10)
 - [x] Requirements are testable and unambiguous
 - [x] Success criteria are measurable
 - [x] Success criteria are technology-agnostic (no implementation details)

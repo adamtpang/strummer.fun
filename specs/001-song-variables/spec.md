@@ -1,4 +1,4 @@
-# Feature Specification: Song variables and the first ult study batch
+# Feature Specification: Song variables and the full ult study
 
 **Feature Branch**: `spec-song-variables`
 
@@ -6,7 +6,7 @@
 
 **Status**: Draft
 
-**Input**: User description: "Define the song-variable schema for analyzing the ult playlist (844 songs): the subcomponents of a song (beat, lyrics, chords, vocals, arrangement, production/mix, exported file, distribution via DistroKid) and the critical variables to measure per song, building on songs/SONGBOOK.md. Agree variables with Adam before analyzing. Output feeds songwriting and production in strummer, released as pacifica.surf." Refined in chat: add melody; first batch is ult tracks 1 to 100 (the oldest); real chords, BPM and lyric study (by licensed link, never copied); a personal notes field per song.
+**Input**: User description: "Define the song-variable schema for analyzing the ult playlist (844 songs): the subcomponents of a song (beat, lyrics, chords, vocals, arrangement, production/mix, exported file, distribution via DistroKid) and the critical variables to measure per song, building on songs/SONGBOOK.md. Agree variables with Adam before analyzing. Output feeds songwriting and production in strummer, released as pacifica.surf." Refined in chat: add melody; scope is the whole ult playlist (Adam, 2026-12-10; earlier the first batch was tracks 1 to 100); real chords, BPM and lyric study (by licensed link, never copied); a personal notes field per song.
 
 ## Purpose
 
@@ -42,7 +42,7 @@ after those five.
 
 **Why this priority**: Manual before automation. A variable that cannot be
 filled honestly, or does not change how Adam writes, should die here before
-it is repeated across 100 songs.
+it is repeated across about 790 songs.
 
 **Independent Test**: Five finished cards exist, each value has a source and
 confidence label, Adam has reviewed every card, and a short changelog records
@@ -55,17 +55,18 @@ which variables were added, cut or renamed.
 
 ---
 
-### User Story 2 - Fill the oldest 100 ult tracks (Priority: P2)
+### User Story 2 - Fill the whole ult playlist (Priority: P2)
 
-Using the frozen list, cards are filled for ult tracks 1 to 100 (from "Come
-Softly To Me", The Fleetwoods, 1959, to "Red Barchetta", Rush, 1981). Repeated
-songs get one card that lists every version Adam added.
+Using the frozen list, cards are filled for every song in ult: 844 tracks,
+about 790 unique songs, as pulled on 2026-12-10 into
+`songs/ult-tracks-2026-12-10.json`. Work runs in batches of about 50, each
+reviewed before the next. Repeated songs get one card that lists every
+version Adam added.
 
 **Why this priority**: This is the evidence base. Without enough real cards,
 throughlines stay hypotheses.
 
-**Independent Test**: Count the cards. Every unique song in tracks 1 to 100
-has one, and every required field is filled or marked "Not found".
+**Independent Test**: Count the cards. Every unique song in ult has one, and every required field is filled or marked "Not found".
 
 **Acceptance Scenarios**:
 
@@ -88,7 +89,7 @@ claim can be traced to the cards it came from.
 
 **Acceptance Scenarios**:
 
-1. **Given** 100 filled cards, **When** the summary is written, **Then** no sentence states a pattern without a count and the number of cards it was computed over.
+1. **Given** a finished batch of cards, **When** the summary is written, **Then** no sentence states a pattern without a count and the number of cards it was computed over.
 2. **Given** a field that is "Not found" on most cards, **When** the summary is written, **Then** that field is reported as too thin to judge rather than summarized.
 
 ---
@@ -135,7 +136,7 @@ agent-filled fields on the same card.
 - **FR-011**: The variable list MUST be frozen only after Adam reviews five complete cards (User Story 1), and the freeze MUST be recorded with a changelog.
 - **FR-012**: Measured audio fields (loudness, dynamic range, stereo width, measured tempo) MUST come from [NEEDS CLARIFICATION: what audio source is allowed for measured fields? See Q2.]
 - **FR-013**: The batch summary MUST state a count and denominator for every pattern it reports, and mark each of the seven throughlines supported, weakened or unclear.
-- **FR-014**: The first batch MUST cover the unique songs in ult tracks 1 to 100, at a depth of [NEEDS CLARIFICATION: full deep fields on every song, or core on all and deep on a subset? See Q1.]
+- **FR-014**: The study MUST cover every unique song in ult, in reviewed batches of about 50, at this depth (Adam, 2026-12-10): core fields (FR-002) on every song; deep fields (FR-003) only on songs Adam added more than once.
 
 ### Key Entities
 
@@ -151,7 +152,7 @@ agent-filled fields on the same card.
 
 ### Measurable Outcomes
 
-- **SC-001**: 100% of unique songs in ult tracks 1 to 100 have a card.
+- **SC-001**: 100% of unique songs in ult (about 790) have a card.
 - **SC-002**: 100% of filled values carry a source, confidence and how-obtained label; zero unlabeled values.
 - **SC-003**: Core fields are filled (not "Not found") on at least 90% of cards; tempo and key on at least 95%.
 - **SC-004**: Zero full lyric texts in the public repo, checked before every commit.
@@ -163,7 +164,7 @@ agent-filled fields on the same card.
 
 - One card per song, not per recording; the card names which version its values describe (default: the earliest version Adam added).
 - Songs already in `SONGBOOK.md` keep their rows; cards link to them rather than duplicating.
-- The ult track order captured on 2026-12-05 defines "tracks 1 to 100"; later playlist edits do not change this batch.
+- The ult snapshot of 2026-12-10 (`songs/ult-tracks-2026-12-10.json`, 844 tracks in playlist order) defines the scope; later playlist edits are a new snapshot.
 - Sources follow the songbook's existing practice (Hooktheory, published sheet music, reputable music-theory and reference pages), read one song at a time, not scraped.
 - Part 9 (Release) is defined in the schema now but filled only when Pacifica songs exist.
 - No paid tools, APIs or subscriptions are needed; anything that would cost money is raised with Adam first.
