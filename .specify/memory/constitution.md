@@ -1,6 +1,7 @@
 <!--
 Sync Impact Report
-- Version: 1.0.0 -> 1.1.0 (II: lyrics studied by licensed link, Adam may keep private lyric notes; III: per-song personal notes)
+- Version: 1.1.0 -> 1.2.0 (II: licensed samples allowed, with five conditions and a sample log)
+- Previous: 1.0.0 -> 1.1.0 (II: lyrics studied by licensed link, Adam may keep private lyric notes; III: per-song personal notes)
 - Added principles: I. Honest data, II. Learn the technique, never copy the work,
   III. Adam's ear decides, IV. Manual before automation, V. Free and local first
 - Added sections: Working constraints, Workflow
@@ -33,8 +34,30 @@ short line. Agents do not write out full lyric text. Adam may keep lyric text
 he pastes himself in a private, git-ignored notes file, never in the public
 repo. Do not bulk-scrape chord or lyric sites, do not download audio in ways
 that break a service's terms, and do not recreate a recognizable melody, lyric
-or recording in a release. AI-assisted releases disclose the tools honestly to
-distributors.
+or recording in a release, unless it is a licensed sample under the rules
+below. AI-assisted releases disclose the tools honestly to distributors.
+
+Licensed samples are allowed. A release may use part of an existing recording
+or composition only when all of these hold:
+
+1. Both rights are covered: the master (the recording) and the composition
+   (the writing). An interpolation (replaying it) still needs the
+   composition license.
+2. The license is in writing and active before release, either from a
+   pre-cleared catalog (for example Tracklib, used only with its own master
+   file) or directly from the rights holders.
+3. The audio used is the exact file the license covers, never a copy taken
+   from a streaming service, video site, vinyl or CD the license does not
+   name.
+4. Each sample is logged with the song: source, seconds used, license type,
+   revenue share or fee, and reporting duty (for example Tracklib's
+   six-monthly revenue report). The original writers are credited at
+   distribution.
+5. Any subscription, fee or revenue share needs Adam's explicit go first
+   (principle V).
+
+Royalty-free sounds whose license allows commercial release need only the
+log entry.
 
 ### III. Adam's ear decides
 
@@ -75,4 +98,4 @@ This constitution guides spec-driven work in this repo. Where it conflicts with
 to match. Amendments bump the version: major for removed or redefined
 principles, minor for new principles or sections, patch for wording.
 
-**Version**: 1.1.0 | **Ratified**: 2026-12-05 | **Last Amended**: 2026-12-05
+**Version**: 1.2.0 | **Ratified**: 2026-12-05 | **Last Amended**: 2026-12-10
