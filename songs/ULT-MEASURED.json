@@ -1,0 +1,760 @@
+{
+ "measuredAt": "2026-10-01",
+ "source": "Apple 30-second previews",
+ "validation": {
+  "sketches": 6,
+  "keyCorrect": 5,
+  "keyWithinTopThree": 5,
+  "tempoExact": 5,
+  "tempoExactOrOctave": 6,
+  "tempoWithinTopTwo": 6
+ },
+ "rows": [
+  {
+   "number": 1,
+   "title": "Born to Be Needed",
+   "artist": "Tennis",
+   "matched": true,
+   "matchedAs": "Born To Be Needed / Tennis",
+   "year": "2017",
+   "genre": "Alternative",
+   "fullSeconds": 208,
+   "seconds": 30,
+   "key": "G",
+   "keyAlternates": [
+    "Em",
+    "Am"
+   ],
+   "chords": [
+    "Bm7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 60,
+    "alt": 120,
+    "clarity": 1.19
+   },
+   "brightnessHz": 1256,
+   "loudnessRangeDb": 2.7
+  },
+  {
+   "number": 2,
+   "title": "My Golden Years",
+   "artist": "The Lemon Twigs",
+   "matched": true,
+   "matchedAs": "My Golden Years / The Lemon Twigs",
+   "year": "2024",
+   "genre": "Alternative",
+   "fullSeconds": 194,
+   "seconds": 30,
+   "key": "F#",
+   "keyAlternates": [
+    "B",
+    "G#m"
+   ],
+   "chords": [
+    "G#m7",
+    "Bmaj7"
+   ],
+   "changes": 2,
+   "tempo": {
+    "bpm": 152,
+    "alt": 77,
+    "clarity": 1.04
+   },
+   "brightnessHz": 1813,
+   "loudnessRangeDb": 3.3
+  },
+  {
+   "number": 3,
+   "title": "Softly (Tokyo)",
+   "artist": "Benny Sings",
+   "matched": true,
+   "matchedAs": "Softly (Tokyo) / Benny Sings",
+   "year": "2018",
+   "genre": "R&B/Soul",
+   "fullSeconds": 196,
+   "seconds": 30,
+   "key": "D#m",
+   "keyAlternates": [
+    "Am",
+    "F"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 133,
+    "alt": 66,
+    "clarity": 1.03
+   },
+   "brightnessHz": 1079,
+   "loudnessRangeDb": 4
+  },
+  {
+   "number": 4,
+   "title": "I've Got A Broken Heart",
+   "artist": "The Lemon Twigs",
+   "matched": true,
+   "matchedAs": "I've Got A Broken Heart / The Lemon Twigs",
+   "year": "2025",
+   "genre": "Rock",
+   "fullSeconds": 169,
+   "seconds": 30,
+   "key": "Am",
+   "keyAlternates": [
+    "Em",
+    "G"
+   ],
+   "chords": [
+    "Bm7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 129,
+    "alt": 65,
+    "clarity": 1.07
+   },
+   "brightnessHz": 1387,
+   "loudnessRangeDb": 12.4
+  },
+  {
+   "number": 5,
+   "title": "Beggin'",
+   "artist": "Frankie Valli & The Four Seasons",
+   "matched": true,
+   "matchedAs": "Beggin' / Frankie Valli & The Four Seasons",
+   "year": "1967",
+   "genre": "Country",
+   "fullSeconds": 171,
+   "seconds": 30,
+   "key": "F",
+   "keyAlternates": [
+    "Am",
+    "C"
+   ],
+   "chords": [
+    "Am7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 65,
+    "alt": 130,
+    "clarity": 1.12
+   },
+   "brightnessHz": 1379,
+   "loudnessRangeDb": 5.6
+  },
+  {
+   "number": 6,
+   "title": "Lovers' Carvings",
+   "artist": "Bibio",
+   "matched": true,
+   "matchedAs": "Lovers' Carvings / Bibio",
+   "year": "2009",
+   "genre": "Electronic",
+   "fullSeconds": 239,
+   "seconds": 30,
+   "key": "Em",
+   "keyAlternates": [
+    "G",
+    "Am"
+   ],
+   "chords": [
+    "Cmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 59,
+    "alt": 118,
+    "clarity": 1.18
+   },
+   "brightnessHz": 1261,
+   "loudnessRangeDb": 3.7
+  },
+  {
+   "number": 7,
+   "title": "Looking for the Magic",
+   "artist": "Phil Seymour",
+   "matched": true,
+   "matchedAs": "Looking for the Magic (Bonus Track) / Phil Seymour",
+   "year": "1980",
+   "genre": "Rock",
+   "fullSeconds": 182,
+   "seconds": 30,
+   "key": "F",
+   "keyAlternates": [
+    "Am",
+    "Em"
+   ],
+   "chords": [
+    "Am7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 148,
+    "alt": 74,
+    "clarity": 1.01
+   },
+   "brightnessHz": 1350,
+   "loudnessRangeDb": 3.1
+  },
+  {
+   "number": 8,
+   "title": "Pharmacist",
+   "artist": "Alvvays",
+   "matched": true,
+   "matchedAs": "Pharmacist / Alvvays",
+   "year": "2022",
+   "genre": "Alternative",
+   "fullSeconds": 124,
+   "seconds": 30,
+   "key": "Am",
+   "keyAlternates": [
+    "Em",
+    "G"
+   ],
+   "chords": [
+    "Bm7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 144,
+    "alt": 192,
+    "clarity": 1.07
+   },
+   "brightnessHz": 1489,
+   "loudnessRangeDb": 10.6
+  },
+  {
+   "number": 9,
+   "title": "Electric Feel",
+   "artist": "MGMT",
+   "matched": true,
+   "matchedAs": "Electric Feel (Justice Remix) / MGMT",
+   "year": "2008",
+   "genre": "Alternative",
+   "fullSeconds": 327,
+   "seconds": 30,
+   "key": "Em",
+   "keyAlternates": [
+    "G",
+    "Am"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 54,
+    "alt": 108,
+    "clarity": 1.02
+   },
+   "brightnessHz": 1607,
+   "loudnessRangeDb": 3.2
+  },
+  {
+   "number": 10,
+   "title": "When the War Ends",
+   "artist": "Portugal. The Man",
+   "matched": true,
+   "matchedAs": "When the War Ends / Portugal. The Man",
+   "year": "2010",
+   "genre": "Alternative",
+   "fullSeconds": 211,
+   "seconds": 30,
+   "key": "G",
+   "keyAlternates": [
+    "Em",
+    "Am"
+   ],
+   "chords": [
+    "Am7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 65,
+    "alt": 97,
+    "clarity": 1.02
+   },
+   "brightnessHz": 1238,
+   "loudnessRangeDb": 3.3
+  },
+  {
+   "number": 11,
+   "title": "Punksong",
+   "artist": "CFCF",
+   "matched": true,
+   "matchedAs": "Punksong / CFCF",
+   "year": "2021",
+   "genre": "Electronic",
+   "fullSeconds": 93,
+   "seconds": 30,
+   "key": "Em",
+   "keyAlternates": [
+    "Am",
+    "E"
+   ],
+   "chords": [
+    "G#m7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 78,
+    "alt": 157,
+    "clarity": 1.08
+   },
+   "brightnessHz": 1754,
+   "loudnessRangeDb": 1.6
+  },
+  {
+   "number": 12,
+   "title": "Bob the Builder Theme",
+   "artist": "Bob Builders",
+   "matched": false
+  },
+  {
+   "number": 13,
+   "title": "Caminando Por La Calle",
+   "artist": "Gipsy Kings",
+   "matched": true,
+   "matchedAs": "Caminando por la Calle / Gipsy Kings",
+   "year": "1998",
+   "genre": "Pop",
+   "fullSeconds": 262,
+   "seconds": 30,
+   "key": "F#",
+   "keyAlternates": [
+    "D#m",
+    "F"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 90,
+    "alt": 181,
+    "clarity": 1.08
+   },
+   "brightnessHz": 1185,
+   "loudnessRangeDb": 7.4
+  },
+  {
+   "number": 14,
+   "title": "Go Your Own Way",
+   "artist": "Fleetwood Mac",
+   "matched": true,
+   "matchedAs": "Go Your Own Way / Fleetwood Mac",
+   "year": "1976",
+   "genre": "Rock",
+   "fullSeconds": 224,
+   "seconds": 30,
+   "key": "F",
+   "keyAlternates": [
+    "Am",
+    "G"
+   ],
+   "chords": [
+    "Am7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 136,
+    "alt": 68,
+    "clarity": 1.03
+   },
+   "brightnessHz": 1524,
+   "loudnessRangeDb": 4.4
+  },
+  {
+   "number": 15,
+   "title": "Om Namah Shivaaya",
+   "artist": "Russill Paul",
+   "matched": true,
+   "matchedAs": "Om Namah Shivaaya / Russill Paul",
+   "year": "2000",
+   "genre": "New Age",
+   "fullSeconds": 1055,
+   "seconds": 30,
+   "key": "B",
+   "keyAlternates": [
+    "F#",
+    "D#m"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 195,
+    "alt": 185,
+    "clarity": 1.02
+   },
+   "brightnessHz": 787,
+   "loudnessRangeDb": 9.3
+  },
+  {
+   "number": 16,
+   "title": "Ciento",
+   "artist": "Gipsy Kings",
+   "matched": true,
+   "matchedAs": "Ciento / Gipsy Kings",
+   "year": "1983",
+   "genre": "Iberia",
+   "fullSeconds": 205,
+   "seconds": 30,
+   "key": "Em",
+   "keyAlternates": [
+    "G",
+    "D#m"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 109,
+    "alt": 55,
+    "clarity": 1.07
+   },
+   "brightnessHz": 1572,
+   "loudnessRangeDb": 6.6
+  },
+  {
+   "number": 17,
+   "title": "Perpetuum Mobile",
+   "artist": "Penguin Cafe Orchestra",
+   "matched": true,
+   "matchedAs": "Perpetuum Mobile / Penguin Cafe Orchestra",
+   "year": "1996",
+   "genre": "Rock",
+   "fullSeconds": 270,
+   "seconds": 30,
+   "key": "G",
+   "keyAlternates": [
+    "C",
+    "Em"
+   ],
+   "chords": [
+    "Am7",
+    "Cmaj7"
+   ],
+   "changes": 2,
+   "tempo": {
+    "bpm": 164,
+    "alt": 110,
+    "clarity": 1.02
+   },
+   "brightnessHz": 780,
+   "loudnessRangeDb": 9.2
+  },
+  {
+   "number": 18,
+   "title": "We Are! (ONE PIECE)",
+   "artist": "Hiroshi Kitadani",
+   "matched": true,
+   "matchedAs": "We Are! / Kitadani Hiroshi",
+   "year": "1999",
+   "genre": "Anime",
+   "fullSeconds": 242,
+   "seconds": 30,
+   "key": "Em",
+   "keyAlternates": [
+    "F",
+    "Gm"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 167,
+    "alt": 84,
+    "clarity": 1
+   },
+   "brightnessHz": 1489,
+   "loudnessRangeDb": 5.7
+  },
+  {
+   "number": 19,
+   "title": "Pangaea Girls (Magic Feeling)",
+   "artist": "Candy Claws",
+   "matched": true,
+   "matchedAs": "Pangaea Girls (Magic Feeling) / Candy Claws",
+   "year": "2013",
+   "genre": "Alternative",
+   "fullSeconds": 191,
+   "seconds": 30,
+   "key": "F#",
+   "keyAlternates": [
+    "D#m",
+    "F"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 120,
+    "alt": 60,
+    "clarity": 1.12
+   },
+   "brightnessHz": 1679,
+   "loudnessRangeDb": 4.6
+  },
+  {
+   "number": 20,
+   "title": "Khazad-dum",
+   "artist": "Howard Shore",
+   "matched": true,
+   "matchedAs": "Khazad-Dûm / Howard Shore",
+   "year": "2005",
+   "genre": "Soundtrack",
+   "fullSeconds": 482,
+   "seconds": 30,
+   "key": "Am",
+   "keyAlternates": [
+    "F",
+    "Em"
+   ],
+   "chords": [
+    "Am7",
+    "A#maj7"
+   ],
+   "changes": 2,
+   "tempo": {
+    "bpm": 85,
+    "alt": 170,
+    "clarity": 1.01
+   },
+   "brightnessHz": 1139,
+   "loudnessRangeDb": 4.1
+  },
+  {
+   "number": 21,
+   "title": "if u want me",
+   "artist": "adore",
+   "matched": true,
+   "matchedAs": "If U Want Me (feat. Daiela) / adore",
+   "year": "2024",
+   "genre": "Alternative",
+   "fullSeconds": 100,
+   "seconds": 30,
+   "key": "F",
+   "keyAlternates": [
+    "Am",
+    "Fm"
+   ],
+   "chords": [
+    "Am7",
+    "Bmaj7"
+   ],
+   "changes": 2,
+   "tempo": {
+    "bpm": 98,
+    "alt": 195,
+    "clarity": 1.13
+   },
+   "brightnessHz": 1366,
+   "loudnessRangeDb": 11.7
+  },
+  {
+   "number": 22,
+   "title": "The City",
+   "artist": "The 1975",
+   "matched": true,
+   "matchedAs": "The City / The 1975",
+   "year": "2013",
+   "genre": "Alternative",
+   "fullSeconds": 207,
+   "seconds": 30,
+   "key": "Em",
+   "keyAlternates": [
+    "Am",
+    "G"
+   ],
+   "chords": [
+    "Am7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 95,
+    "alt": 192,
+    "clarity": 1.13
+   },
+   "brightnessHz": 1578,
+   "loudnessRangeDb": 3.6
+  },
+  {
+   "number": 23,
+   "title": "Come Softly To Me",
+   "artist": "The Fleetwoods",
+   "matched": true,
+   "matchedAs": "Come Softly to Me / The Fleetwoods",
+   "year": "1959",
+   "genre": "Rock",
+   "fullSeconds": 145,
+   "seconds": 30,
+   "key": "Fm",
+   "keyAlternates": [
+    "F",
+    "D#m"
+   ],
+   "chords": [
+    "A#m7",
+    "A#7",
+    "C7"
+   ],
+   "changes": 3,
+   "tempo": {
+    "bpm": 123,
+    "alt": 62,
+    "clarity": 1.29
+   },
+   "brightnessHz": 888,
+   "loudnessRangeDb": 7.6
+  },
+  {
+   "number": 24,
+   "title": "halo",
+   "artist": "adore",
+   "matched": true,
+   "matchedAs": "Halo / adore",
+   "year": "2023",
+   "genre": "Pop",
+   "fullSeconds": 184,
+   "seconds": 30,
+   "key": "F",
+   "keyAlternates": [
+    "Am",
+    "C"
+   ],
+   "chords": [
+    "Cmaj7",
+    "Am7",
+    "A#maj7",
+    "Gm7"
+   ],
+   "changes": 4,
+   "tempo": {
+    "bpm": 56,
+    "alt": 111,
+    "clarity": 1.04
+   },
+   "brightnessHz": 1068,
+   "loudnessRangeDb": 13
+  },
+  {
+   "number": 25,
+   "title": "Wreckin' Bar (Ra Ra Ra)",
+   "artist": "The Vaccines",
+   "matched": true,
+   "matchedAs": "Wreckin' Bar (Ra Ra Ra) [Live] / The Vaccines",
+   "year": "2011",
+   "genre": "Alternative",
+   "fullSeconds": 103,
+   "seconds": 30,
+   "key": "Em",
+   "keyAlternates": [
+    "F",
+    "G"
+   ],
+   "chords": [
+    "Bmaj7",
+    "G#m7",
+    "Am7"
+   ],
+   "changes": 3,
+   "tempo": {
+    "bpm": 185,
+    "alt": 93,
+    "clarity": 1.15
+   },
+   "brightnessHz": 1500,
+   "loudnessRangeDb": 14.7
+  },
+  {
+   "number": 26,
+   "title": "War",
+   "artist": "Hypnotic Brass Ensemble",
+   "matched": true,
+   "matchedAs": "War / Hypnotic Brass Ensemble",
+   "year": "2009",
+   "genre": "Jazz",
+   "fullSeconds": 174,
+   "seconds": 30,
+   "key": "Am",
+   "keyAlternates": [
+    "F",
+    "D#m"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 97,
+    "alt": 192,
+    "clarity": 1.15
+   },
+   "brightnessHz": 1427,
+   "loudnessRangeDb": 2.9
+  },
+  {
+   "number": 27,
+   "title": "Song of Abayi",
+   "artist": "Emahoy Tsege Mariam Gebru",
+   "matched": true,
+   "matchedAs": "Song Of Abayi / Emahoy Tsege Mariam Gebru",
+   "year": "1963",
+   "genre": "Classical",
+   "fullSeconds": 188,
+   "seconds": 30,
+   "key": "D#",
+   "keyAlternates": [
+    "G#",
+    "D#m"
+   ],
+   "chords": [
+    "G#maj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 199,
+    "alt": 116,
+    "clarity": 1.12
+   },
+   "brightnessHz": 632,
+   "loudnessRangeDb": 5.5
+  },
+  {
+   "number": 28,
+   "title": "Falling",
+   "artist": "Keahiwai",
+   "matched": true,
+   "matchedAs": "Falling / Keahiwai",
+   "year": "2002",
+   "genre": "Worldwide",
+   "fullSeconds": 279,
+   "seconds": 30,
+   "key": "B",
+   "keyAlternates": [
+    "D#m",
+    "F#"
+   ],
+   "chords": [
+    "Bmaj7"
+   ],
+   "changes": 1,
+   "tempo": {
+    "bpm": 152,
+    "alt": 76,
+    "clarity": 1.03
+   },
+   "brightnessHz": 1049,
+   "loudnessRangeDb": 7
+  }
+ ]
+}

@@ -876,3 +876,92 @@ body.suno-dj-page footer.site {
     transition: none;
   }
 }
+
+/* Tier ranking under the player, and the tier list tab. */
+.tier-wrap {
+  border-top: 1px solid var(--dj-rule);
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem 1.25rem;
+}
+
+.tier-bar {
+  align-items: center;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.tier-bar .direction-label {
+  margin-right: 0.35rem;
+}
+
+.tier-button {
+  background: transparent;
+  border: 1px solid var(--dj-rule);
+  border-radius: 4px;
+  color: var(--dj-ink);
+  cursor: pointer;
+  flex: 1;
+  font-family: var(--mono);
+  font-size: 1rem;
+  font-weight: 700;
+  height: 2.6rem;
+  min-width: 0;
+}
+
+.tier-button[aria-pressed='true'] {
+  background: var(--dj-ink);
+  border-color: var(--dj-ink);
+  color: var(--dj-bg);
+}
+
+.tier-row {
+  align-items: flex-start;
+  border-bottom: 1px solid var(--dj-rule);
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: 3.2rem minmax(0, 1fr);
+  padding: 0.6rem 0;
+}
+
+.tier-row:last-child {
+  border-bottom: 0;
+}
+
+.tier-row-label {
+  font-family: var(--mono);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.tier-row[data-tier-row='none'] .tier-row-label {
+  color: var(--dj-muted);
+  font-size: 0.68rem;
+}
+
+.tier-row-songs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  min-height: 1.6rem;
+}
+
+.tier-pick {
+  background: transparent;
+  border: 1px solid var(--dj-rule);
+  border-radius: 4px;
+  color: var(--dj-ink);
+  cursor: pointer;
+  font-size: 0.76rem;
+  max-width: 100%;
+  overflow: hidden;
+  padding: 0.25rem 0.45rem;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tier-pick[aria-current='true'] {
+  border-color: var(--dj-ink);
+  font-weight: 700;
+}

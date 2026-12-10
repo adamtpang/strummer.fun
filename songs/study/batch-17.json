@@ -1,0 +1,86 @@
+[
+ {
+  "n": 843,
+  "title": "Carry On",
+  "artist": "Jungle",
+  "len": "2:48",
+  "adds": [
+   843
+  ],
+  "tb_title": "Carry On",
+  "spotify_id": "5SHtU2P8fASB2tjdOh1jMc",
+  "key": "F♯ major",
+  "bpm": 76,
+  "released": "March 24, 2026",
+  "year": 2026,
+  "energy": 79,
+  "danceability": 44,
+  "happiness": 47,
+  "acousticness": 50,
+  "instrumentalness": 0,
+  "loudness_db": -6,
+  "mode": "major",
+  "source": "https://tunebat.com/Info/x/5SHtU2P8fASB2tjdOh1jMc",
+  "how": "looked up (Spotify algorithmic analysis via Tunebat)",
+  "key_confidence": "low",
+  "bpm_confidence": "medium",
+  "songbook_check": {
+   "artist": "Jungle",
+   "key": "not found",
+   "bpm": "not found"
+  },
+  "deep_card": null,
+  "double_time_risk": false,
+  "feel": "Not judged yet",
+  "vocal_type": "Not judged yet",
+  "hook_type": "Not judged yet",
+  "seconds_to_first_chorus": "Not judged yet",
+  "lane": "Not judged yet",
+  "adam": {
+   "rating": null,
+   "second_that_gets_you": null,
+   "why": null,
+   "notes": null
+  }
+ },
+ {
+  "n": 844,
+  "title": "Look Up",
+  "artist": "Sycco",
+  "len": "3:04",
+  "adds": [
+   844
+  ],
+  "tb_title": "Look Up",
+  "spotify_id": "4Zluf3UZvWHcx3nDe6PrXs",
+  "key": "E major",
+  "bpm": 90,
+  "released": "July 29, 2026",
+  "year": 2026,
+  "energy": 76,
+  "danceability": 48,
+  "happiness": 57,
+  "acousticness": 20,
+  "instrumentalness": 0,
+  "loudness_db": -6,
+  "mode": "major",
+  "source": "https://tunebat.com/Info/x/4Zluf3UZvWHcx3nDe6PrXs",
+  "how": "looked up (Spotify algorithmic analysis via Tunebat)",
+  "key_confidence": "low",
+  "bpm_confidence": "medium",
+  "songbook_check": null,
+  "deep_card": null,
+  "double_time_risk": false,
+  "feel": "Not judged yet",
+  "vocal_type": "Not judged yet",
+  "hook_type": "Not judged yet",
+  "seconds_to_first_chorus": "Not judged yet",
+  "lane": "Not judged yet",
+  "adam": {
+   "rating": null,
+   "second_that_gets_you": null,
+   "why": null,
+   "notes": null
+  }
+ }
+]

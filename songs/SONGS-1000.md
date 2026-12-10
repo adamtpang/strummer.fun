@@ -1,5 +1,89 @@
 # The 1,000 songs
 
+## Craft target - 2026-10-05
+
+Adam's ambition: 1,000 S-tier songs for Pacifica and exceptional skill at
+songwriting and production with AI. The September loop below remains the
+working method. Add this quality loop to it; another tool or dashboard is not
+the next step.
+
+S-tier is Adam's listening judgment, not a generated score. A strong candidate
+makes him want to replay it, has a moment he can remember afterward, and keeps
+working when the novelty of making it has worn off. A thousand is the long-term
+catalog ambition. No generation count or workflow guarantees that quality.
+
+Keep the existing catalog stages. Distinguish three observations in each song's
+own notes: a demo exists; Adam chooses to hear it again; a release exists.
+Alternative renders of the same composition remain takes of that song.
+
+### Make, judge, improve
+
+1. Start with one original seed: a lived scene, lyric, guitar riff, chord loop,
+   hummed melody, or voice memo. Keep the source and its authorship.
+2. State what must survive: the emotional premise and the strongest musical
+   moment. Give AI one job, such as proposing verse images, a contrasting
+   section, a bass part, or a different arrangement.
+3. Audition up to three contrasting candidates. Change one major variable so
+   the comparison teaches something. Choose by listening, not prompt length.
+4. Develop the strongest into a playable demo with a deliberate ending. Record
+   Adam's vocal or guitar wherever his performance carries the identity.
+5. Listen again in a separate session. Note the moment worth keeping, the
+   weakest timestamp, and one specific revision. Revise that weakness first.
+6. After ten demos, choose the favorites and carry one audible lesson into the
+   next round. Finish one keeper at a time; retain the other takes.
+
+One working session should leave one playable take or a concrete improvement
+to the active song. Demo completion means a saved, listenable recording with a
+beginning, development, and ending, linked from its existing song entry. It does
+not require a release master. Count smaller fragments as sketches.
+
+### The skills to practice
+
+| Skill | A useful AI task | Adam's listening test |
+| --- | --- | --- |
+| Hook and melody | Suggest variations around an original sung phrase | Can I sing the best part back? |
+| Lyrics | Offer concrete images and alternatives that fit the sung rhythm | Would I actually say this, and can I sing it naturally? |
+| Harmony | Audition a voicing, bass movement, or one chord substitution | Does it strengthen the feeling under the melody? |
+| Arrangement | Propose entries, exits, responses, and a contrasting section | Does the song develop without burying its best part? |
+| Production | Compare one vocal treatment, groove, or texture | Do I prefer it at matched listening volume? |
+
+Study one loved song per round for one of these questions, then use the lesson
+in an original demo that session. Reference a specific technique; invent new
+melody and lyrics. The ULT songbook is draft research, so verify a musical claim
+by listening before building a lesson around it.
+
+### Active song: Girl Bossa
+
+Use [the existing song entry](src/content/songs/girl-bossa.md), including its
+approved September 14 lyrics and linked Suno demo. Its current lyric arc moves
+from circling thoughts, to hiding in Eden, to someone finding the narrator, to
+letting the world turn. Keep that arc and the original refrain for this pass.
+The following is an arrangement proposal, not a new approved song version.
+
+Production brief to try with the existing demo or original recording:
+
+> An intimate guitar-led song about circling thoughts, hiding in a garden, and
+> letting someone in. Preserve the supplied refrain, sung melody, guitar motif,
+> and approved lyrics. Keep the pulse unhurried, with warm bass and light,
+> syncopated percussion. Let the first refrain feel close and exposed; add one
+> answering instrument when the visitor enters the lyric. Give the final
+> refrain more warmth, then strip back for "And the world keeps turning / And
+> I let it turn." Keep the lead voice intelligible and leave space between
+> phrases. Avoid a busy arrangement that competes with the vocal.
+
+First session: compare the existing demo with one sparse arrangement and one
+more rhythmic arrangement. Choose the take that preserves the strongest
+refrain, note its weakest timestamp, and fix that section. Capture the actual
+chords and tempo from the recording rather than guessing them from this brief.
+The latest phone performance still needs to be located before editing its
+audio. Do not overwrite the approved lyrics or promote its production stage
+without the resulting recording and Adam's decision.
+
+Slip Away and Eden's Hazard stay on the seed shelf. Their song entries already
+record reported demos; attach the correct audio or Suno links when available.
+Do not recreate them from titles alone. Pacifica's character and visual work
+continues in its own project and can accompany the chosen song.
+
 ## The plan (2026-09-14, supersedes BATCH-01 and PLAN-2026-08-30)
 
 Built from what actually happened, not from what was planned. In five years of

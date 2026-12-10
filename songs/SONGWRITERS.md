@@ -128,6 +128,34 @@ to them, and asks artists to meditate before working with him. The lesson:
 taste and reduction are a real skill, separable from technical skill
 entirely.
 
+**Bob Dylan**, per his memoir *Chronicles: Volume One* as retold in the
+Founders podcast episode "How Bob Dylan Studied His Way to Greatness"
+(youtube.com/watch?v=N6kHJVl7_ss, notes taken 2026-10-01; secondhand, not
+checked against the book). His method before he had written much of anything:
+
+- **Study everything first.** Months in record-store listening booths and
+  other people's record collections, until he could play other singers' songs
+  the way they played them.
+- **Practice in public.** He played anywhere, for anyone, for a few dollars,
+  rather than alone in a room.
+- **Repertoire was the edge.** He says better musicians were around; what set
+  him apart was how many songs he knew, and that nobody else was doing what he
+  was doing.
+- **Read outside music.** Biographies, history, poetry, old newspapers, read
+  for the language and stored for later use in songs.
+- **Find the rules in one master.** He took the structure of songwriting from
+  Hank Williams's records, internalized, then broke with them later.
+- **Pick one hero and copy him fully.** After hearing Woody Guthrie he decided
+  to sing only Guthrie's songs; his first real song reused a Guthrie melody.
+- **When stuck, move.** Walks, rides, nature, a night's sleep; the recovery at
+  46 came from watching an unknown bar singer, not from thinking harder.
+- **Keep making through the weak periods.** He accepted that not every album
+  would be his best and released them anyway.
+
+The lesson for the protocol below: the copying stage is not a detour. Learn
+whole songs by the people you love until you can play them as they do, then
+write your own on their melodies and forms.
+
 Three different answers, same shape: each one picked a real constraint
 (melody-first, hardware-only, no-DAW) and let it do the deciding instead of
 staying infinitely flexible.

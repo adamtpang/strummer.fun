@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 3000">
+<defs><linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2a3a"/><stop offset="1" stop-color="#1c5560"/></linearGradient></defs>
+<rect width="3000" height="3000" fill="url(#n)"/>
+<circle cx="2250" cy="700" r="230" fill="#f3ead8"/>
+<g fill="none" stroke="#f3ead8" stroke-width="16" stroke-linecap="round" opacity="0.55">
+<path d="M200 2050 q 220 -90 440 0 t 440 0 t 440 0 t 440 0 t 440 0 t 440 0"/>
+<path d="M200 2300 q 220 -90 440 0 t 440 0 t 440 0 t 440 0 t 440 0 t 440 0" opacity="0.7"/>
+<path d="M200 2550 q 220 -90 440 0 t 440 0 t 440 0 t 440 0 t 440 0 t 440 0" opacity="0.4"/>
+</g>
+<rect x="560" y="1420" width="420" height="480" fill="#12222c"/>
+<polygon points="520,1420 770,1200 1020,1420" fill="#12222c"/>
+<rect x="700" y="1580" width="140" height="170" fill="#f6b26b"/>
+<text x="1500" y="1060" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="380" fill="#f3ead8">Girl Bossa</text>
+<text x="1500" y="2840" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="100" letter-spacing="60" fill="#f6b26b">PACIFICA</text>
+</svg>

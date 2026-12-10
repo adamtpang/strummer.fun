@@ -1,0 +1,187 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/suno-dj.css';
+---
+
+<Base
+  title="Strummer feed"
+  description="One song at a time. Stay to the end or skip it."
+  bodyClass="suno-dj-page feed-page"
+>
+  <div class="feed" data-feed-root>
+    <section class="feed-now" data-now hidden>
+      <h1 class="feed-title"><span data-title></span> <span class="feed-version" data-version></span></h1>
+      <img class="feed-cover" data-cover alt="" />
+      <iframe
+        class="feed-frame"
+        data-frame
+        src="about:blank"
+        title="Song player"
+        allow="autoplay; encrypted-media"
+      ></iframe>
+      <form class="feed-skip-form" data-skip-form>
+        <input
+          type="text"
+          data-why
+          maxlength="500"
+          autocomplete="off"
+          aria-label="Why you are skipping it"
+          placeholder="skipping? say why"
+        />
+        <button type="submit">Skip</button>
+      </form>
+      <div class="feed-detail">
+        <h2>Prompt</h2>
+        <p data-prompt></p>
+        <h2>Lyrics</h2>
+        <p class="feed-lyrics" data-lyrics></p>
+      </div>
+    </section>
+
+    <p class="feed-empty" data-empty hidden></p>
+
+    <p class="sr-only" data-announcer aria-live="polite"></p>
+  </div>
+
+  <script>
+    import {
+      addSongs,
+      emptyFeed,
+      feedMarkdown,
+      isFeedState,
+      nextSongId,
+      record,
+      type FeedState,
+    } from '../lib/feed';
+
+    const STORAGE_KEY = 'strummer-feed-v1';
+    const TICK_MS = 500;
+
+    const root = document.querySelector<HTMLElement>('[data-feed-root]')!;
+    const find = <T extends HTMLElement>(selector: string) => root.querySelector<T>(selector)!;
+    const now = find('[data-now]');
+    const title = find('[data-title]');
+    const version = find('[data-version]');
+    const prompt = find('[data-prompt]');
+    const lyrics = find('[data-lyrics]');
+    const frame = find<HTMLIFrameElement>('[data-frame]');
+    const cover = find<HTMLImageElement>('[data-cover]');
+    // Suno's player keeps its artwork small at any size, so the cover is shown
+    // here from Suno's public image for the song.
+    const coverUrl = (id: string) => `https://cdn2.suno.ai/image_large_${id}.jpeg`;
+    const skipForm = find<HTMLFormElement>('[data-skip-form]');
+    const why = find<HTMLInputElement>('[data-why]');
+    const empty = find('[data-empty]');
+    const announcer = find('[data-announcer]');
+
+    const load = (): FeedState => {
+      try {
+        const parsed: unknown = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null');
+        return isFeedState(parsed) ? parsed : emptyFeed();
+      } catch {
+        return emptyFeed();
+      }
+    };
+
+    let state = load();
+    const save = () => localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    const current = () => state.songs.find((song) => song.id === state.currentId) ?? null;
+
+    // Suno's player sits in a cross-origin frame, so the page cannot see its
+    // playback. Listening time is counted from the first click into the
+    // player, which is the press on play. A pause is not seen and still counts.
+    let startedAt: number | null = null;
+    const heard = () => (startedAt === null ? 0 : (Date.now() - startedAt) / 1000);
+
+    window.addEventListener('blur', () => {
+      if (document.activeElement === frame && startedAt === null) {
+        startedAt = Date.now();
+      }
+    });
+
+    const render = () => {
+      const song = current();
+      now.hidden = !song;
+      empty.hidden = Boolean(song);
+      if (!song) {
+        empty.textContent = state.songs.length
+          ? 'Every song has been skipped out of the feed. Time for a new batch.'
+          : 'No songs in the feed yet.';
+        if (frame.src !== 'about:blank') frame.src = 'about:blank';
+        return;
+      }
+      title.textContent = song.title;
+      version.textContent = `v${song.version}`;
+      prompt.textContent = song.prompt || song.style || 'Not recorded.';
+      lyrics.textContent = song.lyrics || 'No lyrics recorded.';
+      if (cover.src !== coverUrl(song.id)) cover.src = coverUrl(song.id);
+      if (frame.src !== song.embedUrl) frame.src = song.embedUrl;
+    };
+
+    const advance = (fromId: string) => {
+      state = { ...state, currentId: nextSongId(state, fromId) };
+      save();
+      startedAt = null;
+      why.value = '';
+      render();
+      // Pull focus back to the page so the next press on play is seen.
+      window.focus();
+    };
+
+    setInterval(() => {
+      const song = current();
+      if (!song || startedAt === null) return;
+      if (heard() >= song.duration) {
+        state = record(state, song.id, song.duration);
+        announcer.textContent = `${song.title} finished.`;
+        advance(song.id);
+      }
+    }, TICK_MS);
+
+    // Skip saves the note with how far in the song was. Leaving in the last
+    // tenth of a song is recorded as a finish by record().
+    skipForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const song = current();
+      if (!song) return;
+      state = record(state, song.id, heard(), why.value);
+      advance(song.id);
+    });
+
+    // Batches are loaded, and results read, from outside the page:
+    // window.strummerFeed.add([...]) and window.strummerFeed.notes().
+    (window as unknown as { strummerFeed: unknown }).strummerFeed = {
+      add: (songs: unknown) => {
+        const before = state.songs.length;
+        state = addSongs(state, songs);
+        if (!current()) state = { ...state, currentId: nextSongId(state, null) };
+        save();
+        render();
+        return state.songs.length - before;
+      },
+      notes: () => feedMarkdown(state),
+    };
+
+    render();
+  </script>
+
+  <style is:global>
+    body.feed-page header.site, body.feed-page footer.site { display: none; }
+    .feed { margin: 0 auto; max-width: 40rem; padding: 2rem 1.25rem 3rem; }
+    .feed { max-width: min(40rem, 52vh); padding-top: 1.25rem; }
+    .feed-title { color: var(--dj-ink); font-size: 1.8rem; line-height: 1.2; margin: 0 0 1rem; }
+    .feed-cover { aspect-ratio: 1 / 1; background: var(--dj-surface); border-radius: 14px; display: block; object-fit: cover; width: 100%; }
+    .feed-frame { background: var(--dj-surface); border: 0; border-radius: 14px; display: block; height: 180px; margin-top: 0.75rem; width: 100%; }
+    .feed-skip-form { display: grid; gap: 0.6rem; grid-template-columns: minmax(0, 1fr) 7rem; margin-top: 1rem; }
+    .feed-skip-form input, .feed-skip-form button { background: var(--dj-surface); border: 1px solid var(--dj-rule); border-radius: 8px; color: var(--dj-ink); font: inherit; font-size: 1rem; height: 3.4rem; min-width: 0; padding: 0 1rem; }
+    .feed-skip-form button { background: transparent; cursor: pointer; font-weight: 700; }
+    .feed-skip-form button:hover { border-color: var(--dj-ink); }
+    .feed :focus-visible { outline: 2px solid var(--dj-blue); outline-offset: 2px; }
+    .feed-empty { color: var(--dj-muted); }
+    .feed-version { color: var(--dj-muted); font-family: var(--mono); font-size: 0.9rem; font-weight: 400; }
+    .feed-detail { margin-top: 2.5rem; }
+    .feed-detail h2 { color: var(--dj-muted); font-size: 0.75rem; letter-spacing: 0.08em; margin: 1.5rem 0 0.4rem; text-transform: uppercase; }
+    .feed-detail p { color: var(--dj-ink); font-size: 0.95rem; line-height: 1.55; margin: 0; }
+    .feed-lyrics { white-space: pre-wrap; }
+  </style>
+</Base>

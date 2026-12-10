@@ -18,3 +18,8 @@ flatpak/.flatpak-cargo-generator.py
 # Generated agent handoffs may contain private conversation and account data.
 *_CONTINUE_FROM_*.md
 HANDOFF_*.md
+
+# Private local agent transcripts (never commit or deploy)
+docs/grokbot/
+docs/sessions/
+SESSION_DIGEST.md
